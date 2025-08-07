@@ -1,0 +1,40 @@
+# Trading Analysis Application Requirements
+# Updated with compatible versions for 2024
+
+# Core ML Libraries
+tensorflow>=2.15.0
+torch>=2.1.0
+torchvision>=0.16.0
+stable-baselines3>=2.2.1
+gymnasium>=0.29.1
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Data Processing
+yfinance>=0.2.20
+plotly>=5.15.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# TradingView Integration
+tradingview-ta>=3.3.0
+requests>=2.31.0
+websocket-client>=1.6.0
+
+# Image Processing for Chart Analysis
+opencv-python>=4.8.0
+pillow>=10.0.0
+pytesseract>=0.3.10
+
+# API and Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+schedule>=1.2.0

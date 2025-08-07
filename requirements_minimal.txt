@@ -1,0 +1,28 @@
+# Minimal Requirements for Trading Analysis App
+# Install these first, then add more packages as needed
+
+# Essential Libraries
+numpy
+pandas
+requests
+python-dotenv
+
+# API Framework
+fastapi
+uvicorn
+python-multipart
+
+# Data Processing
+yfinance
+matplotlib
+plotly
+
+# Image Processing (for chart analysis)
+opencv-python
+pillow
+
+# Database
+sqlalchemy
+
+# Utilities
+schedule

@@ -1,0 +1,29 @@
+# Advanced ML Requirements (install after minimal requirements)
+# These packages are larger and may take more time to install
+
+# Machine Learning Core
+tensorflow
+torch
+torchvision
+scikit-learn
+
+# Reinforcement Learning
+stable-baselines3
+gymnasium
+
+# Technical Analysis
+# Note: TA-Lib may need manual installation on Windows
+# Download from: https://www.lfd.uci.edu/~gohlke/pythonlibs/#ta-lib
+# ta-lib
+
+# TradingView Integration
+tradingview-ta
+
+# Image Processing Advanced
+pytesseract
+
+# Data Visualization
+seaborn
+
+# WebSocket Support
+websocket-client
